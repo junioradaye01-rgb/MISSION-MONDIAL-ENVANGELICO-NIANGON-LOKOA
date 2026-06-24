@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Mission Mondial Evangelico Niangon Lokoa",
+  "description": "Site officiel de la Mission Mondial-Evangelico (MME) - Niangon Lokoa et de la Fondation Jokeirrocher.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
